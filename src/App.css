@@ -1,0 +1,229 @@
+/* --- 1. Global Reset & Variables --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Livvic", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #014e56;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1110px;
+  width: 100%;
+  padding: 0 24px;
+}
+
+/* --- 2. Header & Navigation --- */
+header {
+  background-color: #014e56;
+  padding-bottom: 120px;
+}
+
+header .Nav-wrapper {
+  padding-top: 73px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .Nav-wrapper .nav-links {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 40px;
+}
+
+header .Nav-wrapper .nav-links p {
+  color: #ffffff;
+}
+
+header .Nav-wrapper .nav-links .button {
+  background-color: transparent;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  border-radius: 25px;
+  width: 153px;
+  height: 48px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+header .Nav-wrapper .nav-links .button:hover {
+  background-color: #ffffff;
+  color: #014e56;
+}
+
+/* --- 3. Hero / Info Section --- */
+header .info-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 120px;
+  width: 100%;
+  gap: 30px;
+}
+
+header .info-wrapper .h1 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+header .info-wrapper .h1 h1 {
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+header .info-wrapper .h1 .pas {
+  width: 50px;
+  height: 4px;
+  background-color: #f67e7e;
+  margin-top: 20px;
+}
+
+header .info-wrapper .p {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1.5;
+}
+
+header .info-wrapper .p .tepa {
+  width: 50px;
+  height: 4px;
+  background-color: #79c8c7;
+  margin-bottom: 24px;
+}
+
+header .info-wrapper .p p {
+  color: #ffffff;
+  margin: 0;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* --- 4. Main Section (Meet the Directors) --- */
+main {
+  background-color: #004047;
+  width: 100%;
+  padding: 140px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+main .section-1 {
+  width: 100%;
+  max-width: 1110px;
+}
+
+main .section-1 .main-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 64px;
+  width: 100%;
+}
+
+main .section-1 .main-wrapper .title-text {
+  font-size: 48px;
+  font-weight: 700;
+  text-align: center;
+  color: #ffffff;
+  gap: 70px;
+}
+
+/* --- 5. Directors Cards Layout --- */
+main .section-1 .main-wrapper .d-cards-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  width: 100%;
+}
+main .section-1 .main-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+main .section-1 .main-wrapper .d-cards-container .d-cards {
+  background-color: #012f34;
+  padding: 32px 24px 56px 24px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: center;
+  width: 350px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+main .section-1 .main-wrapper .d-cards-container .d-cards:hover {
+  transform: translateY(-5px);
+  width: 350px;
+}
+
+main .section-1 .main-wrapper .d-cards-container .d-cards .card-img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid #79c8c7;
+  margin-bottom: 16px;
+  object-fit: cover;
+}
+
+main .section-1 .main-wrapper .d-cards-container .d-cards .d-name {
+  color: #79c8c7;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 4px 0;
+}
+
+main .section-1 .main-wrapper .d-cards-container .d-cards .d-job {
+  color: #ffffff;
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* --- 6. Mobile Responsive --- */
+@media (max-width: 768px) {
+  header .info-wrapper {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  header .info-wrapper .h1 {
+    align-items: center;
+  }
+
+  header .info-wrapper .p {
+    align-items: center;
+  }
+
+  main .section-1 .main-wrapper .d-cards-container .d-cards {
+    width: 100%;
+    max-width: 350px;
+  }
+}
